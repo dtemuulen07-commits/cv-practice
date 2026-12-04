@@ -21,3 +21,4 @@ I score 40 and still find time to complain to the referee about the one foul I d
 
 ## Contact
 Email: definitely-not-flopping@example.com
+- Bonus skill: celebrating before the shot goes in
